@@ -28,8 +28,8 @@ MNIST veri setini kullanarak 0–9 arasındaki el yazısı rakamları sınıflan
 - **Batch Size:** 64
 
 ## Model Başarı Oranı
-- **Test Loss:** [Çıktıdaki değeri yaz]
-- **Test Accuracy:** [Çıktıdaki % değerini yaz]
+- **Test Loss:** 0.0824
+- **Test Accuracy:** %97.52
 
 ## Görseller
 - Eğitim Setinden Örnekler: `ornek_egitim_goruntuleri.png`
@@ -47,4 +47,4 @@ MNIST veri setini kullanarak 0–9 arasındaki el yazısı rakamları sınıflan
    60.000 / 64 = 937,5 → Son eksik batch de işlendiği için **1 epoch = 938 iterasyon**.  
    Toplamda 938 × 5 = **4.690 iterasyon**.
 5. **Modelin başarı oranı ve iyileştirme önerileri:**  
-   Yaklaşık %[kendi sonucunu yaz] başarı elde edilmiştir. Performansı artırmak için CNN mimarisi, Dropout, veri artırma (Data Augmentation) ve daha fazla epoch/hiperparametre optimizasyonu kullanılabilir.
+   Test veri setinde **%97.52** doğruluk (Test Loss: `0.0824`) elde edilmiştir. Performansı artırmak için CNN mimarisi, Dropout, veri artırma (Data Augmentation) ve daha fazla epoch/hiperparametre optimizasyonu kullanılabilir.

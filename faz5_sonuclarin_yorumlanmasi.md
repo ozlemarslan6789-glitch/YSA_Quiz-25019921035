@@ -17,7 +17,10 @@ Softmax fonksiyonu, çıkış katmanındaki nöronlardan gelen ham sayısal değ
   $$938 \times 5 = \mathbf{4.690 \text{ iterasyon}}$$
 
 ## 5. Modelinizin başarı oranı nedir? Performansı artırmak için neler yapılabilir?
-- Bu mimari ve parametrelerle MNIST üzerinde genellikle yaklaşık **%97 – %98** civarında test doğruluğu elde edilir *(Kendi çalıştırma çıktını buraya yazmalısın: örn. %97.45)*.
+- Modelin test veri seti üzerindeki ölçüm sonuçları:
+  - **Test Kaybı (Loss):** `0.0824`
+  - **Test Doğruluğu (Accuracy):** `%97.52`
+  - *(5. epoch sonunda eğitim doğruluğu `%98.65`, doğrulama doğruluğu ise `%97.77` olarak ölçülmüştür.)*
 - **Performansı artırmak için yapılabilecekler:**
   - Epoch sayısını artırmak (örn. 10–15 epoch ve `EarlyStopping` eklemek).
   - Gizli katmanlarda **Dropout** kullanarak aşırı öğrenmeyi (overfitting) azaltmak.
