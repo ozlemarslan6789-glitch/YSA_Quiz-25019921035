@@ -1,8 +1,8 @@
 # Yapay Sinir Ağı ile El Yazısı Rakam Tanıma (MNIST)
 
 ## Öğrenci Bilgileri
-- **Ad Soyad:** [Adın Soyadın]
-- **Öğrenci Numarası:** [Öğrenci Numaran]
+- **Ad Soyad:** Özlem Arslan
+- **Öğrenci Numarası:** 2501992135
 
 ## Projenin Amacı
 MNIST veri setini kullanarak 0–9 arasındaki el yazısı rakamları sınıflandırabilen bir Yapay Sinir Ağı (YSA) modeli geliştirmek, eğitmek, test etmek ve sonuçları görselleştirip yorumlamak.
